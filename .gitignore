@@ -1,0 +1,142 @@
+# ────────────────────────────────────────────────
+# DATI SENSIBILI — mai su repo pubblico
+# ────────────────────────────────────────────────
+
+# Variabili d'ambiente con credenziali reali
+.env
+.env.local
+.env.*.local
+
+# File CSV / Excel con dati finanziari importati
+*.csv
+*.xlsx
+*.xls
+*.ofx
+*.qif
+
+# ────────────────────────────────────────────────
+# PYTHON / BACKEND
+# ────────────────────────────────────────────────
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.Python
+pip-wheel-metadata/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# ────────────────────────────────────────────────
+# NODE / ANGULAR / FRONTEND
+# ────────────────────────────────────────────────
+
+node_modules/
+frontend/dist/
+frontend/.angular/
+
+# ────────────────────────────────────────────────
+# DATABASE
+# ────────────────────────────────────────────────
+
+*.db
+*.sqlite3
+*.sqlite
+
+# Volume Docker PostgreSQL (se montato localmente)
+pg_data/
+data/
+
+# ────────────────────────────────────────────────
+# DOCKER
+# ────────────────────────────────────────────────
+
+# Override locali (es. porte diverse, mount locali)
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ────────────────────────────────────────────────
+# CLAUDE CODE
+# ────────────────────────────────────────────────
+
+# Impostazioni locali dell'agente (token, config personale)
+.claude/settings.local.json
+
+# Trascrizioni di sessione (potrebbero contenere dati sensibili)
+.claude/**/*.jsonl
+
+# Claude
+.claude/*
+
+# ────────────────────────────────────────────────
+# EDITOR / IDE
+# ────────────────────────────────────────────────
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# ────────────────────────────────────────────────
+# SISTEMA OPERATIVO
+# ────────────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ────────────────────────────────────────────────
+# LOG & TEMPORANEI
+# ────────────────────────────────────────────────
+
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+
+# ────────────────────────────────────────────────
+# CERTIFICATI & CHIAVI
+# ────────────────────────────────────────────────
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
